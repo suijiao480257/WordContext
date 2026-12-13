@@ -1,0 +1,7 @@
+# 词境 WordContext · https://suijiao480257.github.io/WordContext/
+# 全站可抓取，图片资源一并允许
+
+User-agent: *
+Allow: /
+
+Sitemap: https://suijiao480257.github.io/WordContext/sitemap.xml

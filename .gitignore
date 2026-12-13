@@ -1,0 +1,43 @@
+# ---- Installer binaries (never commit APK / AAB) ----
+*.apk
+*.aab
+*.apks
+*.keystore
+*.jks
+
+# ---- OS junk ----
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Thumbs.db:encryptable
+desktop.ini
+*.swp
+*~
+
+# ---- Editors / IDEs ----
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ---- Build & dependency noise (this repo is static only) ----
+node_modules/
+dist/
+build/
+.cache/
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---- Local secrets / env ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/

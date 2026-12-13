@@ -1,0 +1,1670 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#121211" media="(prefers-color-scheme: dark)" />
+
+<title>词境 WordContext — 原研哉极简美学 × FSRS × AI 语境背单词 App</title>
+
+<meta name="description" content="词境 WordContext 是一款零广告的极简背单词 App：原研哉纸白美学 × FSRS 科学记忆 × 18,000 词真人语音例句 × AI 语境短文。刷完单词马上读进真题语境，点查生词自动回流次日复习。Android 正式包仅 7.71 MB，电脑与 iPhone 网页版直接可用，核心功能永久免费免登录。" />
+<meta name="keywords" content="词境,WordContext,背单词App,无广告背单词,FSRS背单词,AI语境短文,雅思背单词,考研英语,四六级背单词,极简背单词" />
+<meta name="author" content="词境 WordContext" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="https://suijiao480257.github.io/WordContext/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="词境 WordContext" />
+<meta property="og:locale" content="zh_CN" />
+<meta property="og:title" content="词境 WordContext — 原研哉极简美学 × FSRS × AI 语境背单词 App" />
+<meta property="og:description" content="零广告的极简背单词 App。刷完单词马上读进 AI 真题语境：18,000 词真人美音例句、FSRS 科学记忆、120Hz 整屏上滑刷词。Android 仅 7.71 MB，网页版全端可用，核心功能永久免费。" />
+<meta property="og:url" content="https://suijiao480257.github.io/WordContext/" />
+<meta property="og:image" content="https://suijiao480257.github.io/WordContext/assets/og-cover.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="词境 WordContext — 原研哉极简美学 × FSRS 科学记忆 × AI 语境短文" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="词境 WordContext — 原研哉极简美学 × FSRS × AI 语境背单词 App" />
+<meta name="twitter:description" content="零广告的极简背单词 App。刷完单词马上读进 AI 真题语境，点查生词自动回流次日复习。Android 7.71 MB + 网页版全端可用。" />
+<meta name="twitter:image" content="https://suijiao480257.github.io/WordContext/assets/og-cover.png" />
+
+<link rel="icon" type="image/svg+xml" href="assets/icons/icon.svg" />
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon-180.png" />
+<link rel="mask-icon" href="assets/icons/icon.svg" color="#121211" />
+<link rel="manifest" href="assets/site.webmanifest" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://suijiao480257.github.io/WordContext/#app",
+      "name": "词境 WordContext",
+      "alternateName": "WordContext",
+      "url": "https://suijiao480257.github.io/WordContext/",
+      "description": "词境 WordContext 是一款零广告的极简背单词 App：原研哉纸白美学 × FSRS 科学记忆 × 18,000 词全量真人语音例句 × AI 语境短文。刷完单词马上读进 AI 真题语境，阅读中点查生词自动回流次日复习。",
+      "applicationCategory": "EducationalApplication",
+      "applicationSubCategory": "语言学习",
+      "operatingSystem": "Android 7.0+, iOS Safari (PWA), Windows, macOS",
+      "softwareVersion": "1.3.0",
+      "fileSize": "7.71MB",
+      "inLanguage": "zh-CN",
+      "isAccessibleForFree": true,
+      "downloadUrl": "https://github.com/suijiao480257/WordContext/releases/latest",
+      "installUrl": "https://wordcontext-app.pages.dev",
+      "sameAs": [
+        "https://github.com/suijiao480257/WordContext"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "免费版",
+          "price": "0",
+          "priceCurrency": "CNY",
+          "description": "6 大内置词书、18,000 词例句与真人发音、FSRS 记忆调度、双模式刷词、自定义词书导入，永久免费且免登录。"
+        },
+        {
+          "@type": "Offer",
+          "name": "永久会员",
+          "price": "39",
+          "priceCurrency": "CNY",
+          "description": "一次买断、终身免续费。解锁 AI 语境短文精读与多端加密云同步。"
+        },
+        {
+          "@type": "Offer",
+          "name": "包年会员",
+          "price": "58",
+          "priceCurrency": "CNY",
+          "description": "按年订阅，解锁 AI 语境短文精读与多端加密云同步。"
+        },
+        {
+          "@type": "Offer",
+          "name": "包月会员",
+          "price": "12",
+          "priceCurrency": "CNY",
+          "description": "按月订阅，解锁 AI 语境短文精读与多端加密云同步。"
+        }
+      ],
+      "featureList": [
+        "6 大内置词书：高考 / 四级 / 六级 / 考研 / 雅思 / AWL 学术高频词",
+        "18,000 词全量中英双语例句与 36,000 条真人美音",
+        "FSRS 科学记忆调度与记忆电量排序",
+        "120Hz 整屏上滑刷词与电脑端全键盘快捷键",
+        "AI 语境短文精读，每日 2 篇配额，生成后永久本地保存",
+        "多端加密云同步",
+        "自定义词书导入（TXT / CSV / 粘贴自动补全）",
+        "月视图学习日历与已学单词档案",
+        "零开屏广告，核心功能永久免费免登录"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://suijiao480257.github.io/WordContext/#website",
+      "url": "https://suijiao480257.github.io/WordContext/",
+      "name": "词境 WordContext 官网",
+      "inLanguage": "zh-CN",
+      "about": { "@id": "https://suijiao480257.github.io/WordContext/#app" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://suijiao480257.github.io/WordContext/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "词境真的完全免费吗？有没有广告？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "基础背词能力永久免费、免登录即可使用，没有任何开屏广告、横幅广告或激励视频。只有 AI 语境短文（每日 2 篇配额）与多端云同步这两项会产生服务器成本的能力属于会员。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "不付费能用词境到什么程度？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "6 大内置词书、18,000 词例句与真人发音、FSRS 复习调度、双模式刷词、自定义词书导入、学习日历与已学档案全部免费且不限量，可以长期当作一个纯粹的离线背单词工具使用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AI 语境短文每天能生成几篇？生成后要联网才能看吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "每日 2 篇公平使用配额。生成后的短文永久保存在本地，之后即使离线、即使会员到期，也仍可随时重读。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "会员到期后学习记录会消失吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。到期后本地全部词书、词卡与学习记录仍可永久免费使用；云端进度在原账号下冻结保留、不清空，重新开通即可接着续背。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "词境上架 Apple App Store 了吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "暂未上架 Apple App Store。iOS 端目前是 Safari「添加到主屏幕」的网页版（PWA），功能与 Android 原生版一致，同样支持离线重读与云同步。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "词境支持导入自己的词书吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "支持。TXT / CSV 文件上传或直接粘贴均可，会自动创建独立词书，并自动补全音标、多词性与例句。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "换手机或换电脑后能继续背吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。会员的多端加密云同步会同步 FSRS 记忆曲线、每日学习统计、自定义词单与偏好设置，手机、电脑、iPhone 之间无缝续背，并支持 7 天离线保活。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "安装包为什么只有 7.71 MB？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Android 正式签名包仅 7.71 MB，零冗余 SDK，冷启动无阻塞。词库与音频全部以离线资源形式随包分发，不依赖首次启动联网下载。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  :root {
+    --paper: #F7F7F5;
+    --paper-2: #FDFDFC;
+    --ink: #121211;
+    --ink-2: #2A2A27;
+    --warm: #6E6D68;
+    --warm-2: #9A9992;
+    --amber: #D9861C;
+    --amber-soft: rgba(217, 134, 28, 0.10);
+    --hair: rgba(18, 18, 17, 0.10);
+    --hair-soft: rgba(18, 18, 17, 0.055);
+    --surface: rgba(255, 255, 255, 0.66);
+    --shadow: 0 1px 2px rgba(18,18,17,.04), 0 18px 48px -28px rgba(18,18,17,.30);
+    --shadow-soft: 0 1px 2px rgba(18,18,17,.03), 0 10px 30px -22px rgba(18,18,17,.24);
+    --radius: 18px;
+    --maxw: 1160px;
+    --ease: cubic-bezier(.22,.61,.36,1);
+    --serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", Roboto, Helvetica, Arial, sans-serif;
+    --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #121211;
+      --paper-2: #171716;
+      --ink: #F2F1ED;
+      --ink-2: #DCDBD5;
+      --warm: #9C9A93;
+      --warm-2: #6E6D68;
+      --amber: #E8A24A;
+      --amber-soft: rgba(232, 162, 74, 0.12);
+      --hair: rgba(242, 241, 237, 0.12);
+      --hair-soft: rgba(242, 241, 237, 0.06);
+      --surface: rgba(255, 255, 255, 0.035);
+      --shadow: 0 1px 2px rgba(0,0,0,.5), 0 22px 56px -30px rgba(0,0,0,.85);
+      --shadow-soft: 0 1px 2px rgba(0,0,0,.4), 0 12px 32px -24px rgba(0,0,0,.8);
+    }
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
+  }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.75;
+    letter-spacing: .012em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+  }
+
+  img { max-width: 100%; display: block; border-style: none; }
+  a { color: inherit; text-decoration: none; }
+  ::selection { background: var(--amber-soft); color: var(--ink); }
+
+  :focus-visible {
+    outline: 2px solid var(--amber);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: var(--maxw);
+    margin-inline: auto;
+    padding-inline: 28px;
+  }
+  @media (max-width: 640px) {
+    .wrap { padding-inline: 20px; }
+  }
+
+  /* ---------------- Nav ---------------- */
+  .nav {
+    position: sticky;
+    top: 0;
+    z-index: 60;
+    background: color-mix(in srgb, var(--paper) 82%, transparent);
+    -webkit-backdrop-filter: saturate(180%) blur(18px);
+    backdrop-filter: saturate(180%) blur(18px);
+    border-bottom: 1px solid transparent;
+    transition: border-color .3s var(--ease), background .3s var(--ease);
+  }
+  .nav.is-stuck { border-bottom-color: var(--hair-soft); }
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    height: 68px;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--serif);
+    font-size: 17px;
+    letter-spacing: .04em;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .brand img {
+    width: 28px; height: 28px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.18);
+  }
+  .brand em {
+    font-style: normal;
+    color: var(--warm);
+    font-weight: 400;
+    font-size: 13px;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+  }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+    margin-left: auto;
+    font-size: 13.5px;
+    color: var(--warm);
+    letter-spacing: .06em;
+  }
+  .nav-links a {
+    position: relative;
+    padding: 4px 0;
+    transition: color .22s var(--ease);
+  }
+  .nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 100%; bottom: 0;
+    height: 1px;
+    background: var(--amber);
+    transition: right .28s var(--ease);
+  }
+  .nav-links a:hover { color: var(--ink); }
+  .nav-links a:hover::after { right: 0; }
+  .nav-cta {
+    margin-left: 8px;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    height: 34px;
+    padding: 0 16px;
+    border-radius: 999px;
+    background: var(--ink);
+    color: var(--paper);
+    font-size: 13px;
+    letter-spacing: .06em;
+    transition: transform .22s var(--ease), opacity .22s var(--ease);
+  }
+  .nav-cta:hover { transform: translateY(-1px); opacity: .9; }
+  @media (max-width: 860px) {
+    .nav-links { display: none; }
+    .nav-cta { margin-left: auto; }
+  }
+
+  /* ---------------- Hero ---------------- */
+  .hero {
+    position: relative;
+    padding: clamp(56px, 9vw, 104px) 0 clamp(48px, 7vw, 84px);
+    text-align: center;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: -10% -10% auto -10%;
+    height: 78%;
+    background:
+      radial-gradient(58% 52% at 50% 8%, var(--amber-soft), transparent 72%),
+      radial-gradient(42% 40% at 12% 30%, rgba(217,134,28,.05), transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+  }
+  .hero > .wrap { position: relative; z-index: 1; }
+
+  .hero-icon {
+    width: 92px; height: 92px;
+    margin: 0 auto 30px;
+    border-radius: 22px;
+    box-shadow: 0 2px 6px rgba(18,18,17,.10), 0 26px 60px -32px rgba(18,18,17,.55);
+    animation: rise .9s var(--ease) both;
+  }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: none; }
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 12px;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--warm);
+    margin-bottom: 22px;
+  }
+  .eyebrow::before, .eyebrow::after {
+    content: "";
+    width: 26px; height: 1px;
+    background: var(--hair);
+  }
+
+  h1 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(34px, 6.2vw, 66px);
+    line-height: 1.16;
+    letter-spacing: .02em;
+    margin: 0 0 6px;
+    text-wrap: balance;
+  }
+  h1 .amber { color: var(--amber); }
+
+  .hero-sub {
+    font-family: var(--serif);
+    font-size: clamp(16px, 2.2vw, 21px);
+    color: var(--ink-2);
+    letter-spacing: .05em;
+    margin: 18px auto 0;
+    max-width: 30em;
+    text-wrap: balance;
+  }
+  .hero-desc {
+    margin: 20px auto 0;
+    max-width: 34em;
+    color: var(--warm);
+    font-size: 15px;
+    line-height: 1.9;
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 38px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    height: 52px;
+    padding: 0 28px;
+    border-radius: 999px;
+    font-size: 14.5px;
+    letter-spacing: .07em;
+    border: 1px solid transparent;
+    transition: transform .24s var(--ease), background .24s var(--ease), border-color .24s var(--ease), box-shadow .24s var(--ease), color .24s var(--ease);
+    will-change: transform;
+  }
+  .btn svg { width: 17px; height: 17px; flex: none; }
+  .btn-primary {
+    background: var(--ink);
+    color: var(--paper);
+    box-shadow: var(--shadow-soft);
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+  .btn-ghost {
+    background: transparent;
+    color: var(--ink);
+    border-color: var(--hair);
+  }
+  .btn-ghost:hover {
+    border-color: var(--ink);
+    transform: translateY(-2px);
+  }
+  .btn-amber {
+    background: var(--amber);
+    color: #fff;
+    box-shadow: 0 10px 30px -18px rgba(217,134,28,.9);
+  }
+  .btn-amber:hover { transform: translateY(-2px); }
+  @media (max-width: 560px) {
+    .btn { width: 100%; }
+    .actions { gap: 10px; }
+  }
+
+  .hero-note {
+    margin-top: 18px;
+    font-size: 12.5px;
+    color: var(--warm-2);
+    letter-spacing: .06em;
+  }
+
+  /* stat strip */
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1px;
+    margin: clamp(48px, 7vw, 76px) auto 0;
+    max-width: 860px;
+    border: 1px solid var(--hair-soft);
+    border-radius: var(--radius);
+    background: var(--hair-soft);
+    overflow: hidden;
+  }
+  .stat {
+    background: var(--paper);
+    padding: 22px 12px;
+    text-align: center;
+  }
+  .stat b {
+    display: block;
+    font-family: var(--serif);
+    font-size: clamp(21px, 3vw, 28px);
+    font-weight: 600;
+    letter-spacing: .02em;
+    line-height: 1.2;
+  }
+  .stat b .u { font-size: .6em; font-weight: 400; color: var(--warm); margin-left: 2px; }
+  .stat span {
+    display: block;
+    margin-top: 6px;
+    font-size: 11.5px;
+    letter-spacing: .12em;
+    color: var(--warm);
+  }
+  @media (max-width: 640px) {
+    .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  /* ---------------- Section shell ---------------- */
+  section { position: relative; }
+  .sec {
+    padding: clamp(58px, 8.5vw, 108px) 0;
+  }
+  .sec + .sec { border-top: 1px solid var(--hair-soft); }
+
+  .sec-head { max-width: 40em; margin-bottom: clamp(34px, 5vw, 56px); }
+  .sec-head.center { margin-inline: auto; text-align: center; }
+  .sec-label {
+    display: block;
+    font-size: 11.5px;
+    letter-spacing: .24em;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 14px;
+    font-weight: 600;
+  }
+  h2 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(25px, 3.8vw, 38px);
+    line-height: 1.34;
+    letter-spacing: .02em;
+    margin: 0;
+    text-wrap: balance;
+  }
+  .sec-desc {
+    margin: 16px 0 0;
+    color: var(--warm);
+    font-size: 15px;
+    line-height: 1.9;
+  }
+
+  /* ---------------- Feature cards ---------------- */
+  .features {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+  @media (max-width: 780px) { .features { grid-template-columns: 1fr; } }
+
+  .card {
+    position: relative;
+    background: var(--surface);
+    border: 1px solid var(--hair-soft);
+    border-radius: var(--radius);
+    padding: 34px 32px 32px;
+    box-shadow: var(--shadow-soft);
+    transition: transform .34s var(--ease), box-shadow .34s var(--ease), border-color .34s var(--ease);
+    overflow: hidden;
+  }
+  .card::after {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--amber), transparent);
+    opacity: 0;
+    transition: opacity .34s var(--ease);
+  }
+  .card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow);
+    border-color: var(--hair);
+  }
+  .card:hover::after { opacity: .55; }
+
+  .card-idx {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px; height: 30px;
+    border-radius: 9px;
+    border: 1px solid var(--hair);
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--amber);
+    letter-spacing: .02em;
+    margin-bottom: 20px;
+  }
+  .card h3 {
+    font-family: var(--serif);
+    font-size: 19.5px;
+    font-weight: 600;
+    letter-spacing: .03em;
+    margin: 0 0 12px;
+    line-height: 1.5;
+  }
+  .card p {
+    margin: 0;
+    color: var(--warm);
+    font-size: 14.5px;
+    line-height: 1.9;
+  }
+  .card p strong { color: var(--ink-2); font-weight: 600; }
+
+  /* ---------------- Loop ---------------- */
+  .loop {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0;
+    margin-top: 8px;
+    border: 1px solid var(--hair-soft);
+    border-radius: var(--radius);
+    overflow: hidden;
+    background: var(--hair-soft);
+  }
+  .loop-step {
+    background: var(--paper);
+    padding: 30px 24px;
+    position: relative;
+  }
+  .loop-step + .loop-step { border-left: 1px solid var(--hair-soft); }
+  .loop-step .n {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: .16em;
+    color: var(--amber);
+    display: block;
+    margin-bottom: 12px;
+  }
+  .loop-step h4 {
+    font-family: var(--serif);
+    font-size: 16.5px;
+    font-weight: 600;
+    margin: 0 0 8px;
+    letter-spacing: .04em;
+  }
+  .loop-step p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.85;
+    color: var(--warm);
+  }
+  @media (max-width: 900px) {
+    .loop { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .loop-step:nth-child(3) { border-left: none; }
+    .loop-step:nth-child(n+3) { border-top: 1px solid var(--hair-soft); }
+  }
+  @media (max-width: 520px) {
+    .loop { grid-template-columns: 1fr; }
+    .loop-step + .loop-step { border-left: none; border-top: 1px solid var(--hair-soft); }
+  }
+
+  /* ---------------- Gallery ---------------- */
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 18px;
+  }
+  .shot { margin: 0; }
+  .shot-frame {
+    position: relative;
+    border-radius: 22px;
+    border: 1px solid var(--hair);
+    background: var(--paper-2);
+    padding: 7px;
+    box-shadow: var(--shadow-soft);
+    overflow: hidden;
+    transition: transform .4s var(--ease), box-shadow .4s var(--ease);
+  }
+  .shot:hover .shot-frame {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+  }
+  .shot-frame img {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    display: block;
+  }
+  .shot figcaption {
+    margin-top: 12px;
+    text-align: center;
+    font-size: 12px;
+    letter-spacing: .08em;
+    color: var(--warm);
+    line-height: 1.6;
+  }
+  .shot figcaption b {
+    color: var(--ink-2);
+    font-weight: 600;
+    display: block;
+    font-size: 12.5px;
+    letter-spacing: .06em;
+    margin-bottom: 2px;
+  }
+
+  .gallery-desktop {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 18px;
+  }
+  .gallery-desktop .shot-frame { border-radius: 14px; padding: 6px; }
+  .gallery-desktop .shot-frame img { border-radius: 10px; }
+
+  @media (max-width: 1000px) {
+    .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  @media (max-width: 620px) {
+    .gallery {
+      display: flex;
+      gap: 14px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      padding-bottom: 10px;
+      margin-inline: -20px;
+      padding-inline: 20px;
+      scrollbar-width: thin;
+    }
+    .gallery .shot {
+      flex: 0 0 58%;
+      max-width: 230px;
+      scroll-snap-align: center;
+    }
+    .gallery-desktop { grid-template-columns: 1fr; }
+  }
+
+  /* ---------------- Compare table ---------------- */
+  .table-shell {
+    border: 1px solid var(--hair-soft);
+    border-radius: var(--radius);
+    overflow: hidden;
+    background: var(--surface);
+    box-shadow: var(--shadow-soft);
+  }
+  .cmp {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14.5px;
+  }
+  .cmp thead th {
+    text-align: left;
+    padding: 18px 22px;
+    font-size: 12px;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--warm);
+    font-weight: 600;
+    border-bottom: 1px solid var(--hair);
+    background: var(--hair-soft);
+    white-space: nowrap;
+  }
+  .cmp thead th:not(:first-child) { text-align: center; width: 116px; }
+  .cmp tbody td {
+    padding: 15px 22px;
+    border-bottom: 1px solid var(--hair-soft);
+    vertical-align: middle;
+  }
+  .cmp tbody tr:last-child td { border-bottom: none; }
+  .cmp tbody td:not(:first-child) { text-align: center; }
+  .cmp tbody tr:hover { background: var(--hair-soft); }
+  .cmp .yes { color: var(--amber); font-size: 16px; font-weight: 700; }
+  .cmp .no { color: var(--warm-2); font-size: 15px; }
+  .cmp .pro td { background: var(--amber-soft); }
+  .cmp .pro:hover td { background: var(--amber-soft); }
+  .cmp .rowlabel { color: var(--ink-2); }
+  .cmp .rowlabel small {
+    display: block;
+    color: var(--warm-2);
+    font-size: 12px;
+    letter-spacing: .02em;
+    margin-top: 2px;
+  }
+  @media (max-width: 620px) {
+    .cmp { font-size: 13.5px; }
+    .cmp thead th, .cmp tbody td { padding: 13px 14px; }
+    .cmp thead th:not(:first-child) { width: 72px; }
+    .cmp .rowlabel small { display: none; }
+  }
+
+  .promise {
+    margin-top: 18px;
+    padding: 20px 24px;
+    border-left: 2px solid var(--amber);
+    background: var(--amber-soft);
+    border-radius: 0 12px 12px 0;
+    font-size: 13.5px;
+    color: var(--ink-2);
+    line-height: 1.9;
+  }
+  .promise b { color: var(--ink); }
+
+  /* ---------------- Pricing ---------------- */
+  .pricing {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    align-items: stretch;
+  }
+  @media (max-width: 900px) { .pricing { grid-template-columns: 1fr; } }
+
+  .plan {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 34px 30px 32px;
+    border: 1px solid var(--hair-soft);
+    border-radius: var(--radius);
+    background: var(--surface);
+    box-shadow: var(--shadow-soft);
+    transition: transform .34s var(--ease), box-shadow .34s var(--ease), border-color .34s var(--ease);
+  }
+  .plan:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+  .plan.featured {
+    border-color: color-mix(in srgb, var(--amber) 42%, transparent);
+    background:
+      linear-gradient(180deg, var(--amber-soft), transparent 46%),
+      var(--surface);
+    box-shadow: 0 1px 2px rgba(217,134,28,.10), 0 26px 60px -34px rgba(217,134,28,.55);
+  }
+  .plan-tag {
+    position: absolute;
+    top: -1px; right: 22px;
+    transform: translateY(-50%);
+    background: var(--amber);
+    color: #fff;
+    font-size: 11px;
+    letter-spacing: .12em;
+    padding: 5px 12px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .plan-name {
+    font-family: var(--serif);
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: .06em;
+    margin: 0 0 18px;
+  }
+  .plan-price {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .plan-price .cur { font-size: 17px; color: var(--warm); font-weight: 400; }
+  .plan-price .num {
+    font-family: var(--serif);
+    font-size: 46px;
+    line-height: 1;
+    font-weight: 600;
+    letter-spacing: -.01em;
+  }
+  .plan-price .per { font-size: 13.5px; color: var(--warm); letter-spacing: .04em; }
+  .plan-strike {
+    font-size: 12.5px;
+    color: var(--warm-2);
+    text-decoration: line-through;
+    letter-spacing: .04em;
+  }
+  .plan-note {
+    margin: 16px 0 0;
+    font-size: 13px;
+    color: var(--warm);
+    line-height: 1.85;
+    flex: 1;
+  }
+  .plan-list {
+    list-style: none;
+    margin: 18px 0 0;
+    padding: 0;
+    font-size: 13.5px;
+    color: var(--ink-2);
+  }
+  .plan-list li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 9px;
+    line-height: 1.75;
+  }
+  .plan-list li::before {
+    content: "";
+    position: absolute;
+    left: 2px; top: .62em;
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--amber);
+    opacity: .8;
+  }
+  .plan-list li.dim { color: var(--warm-2); }
+  .plan-list li.dim::before { background: var(--warm-2); opacity: .45; }
+
+  .pricing-foot {
+    margin-top: 22px;
+    text-align: center;
+    font-size: 12.5px;
+    color: var(--warm-2);
+    letter-spacing: .04em;
+    line-height: 1.9;
+  }
+
+  /* ---------------- Install ---------------- */
+  .install {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+  @media (max-width: 900px) { .install { grid-template-columns: 1fr; } }
+
+  .install-card {
+    padding: 32px 30px;
+    border: 1px solid var(--hair-soft);
+    border-radius: var(--radius);
+    background: var(--surface);
+    box-shadow: var(--shadow-soft);
+  }
+  .install-card h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--serif);
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: .05em;
+    margin: 0 0 6px;
+  }
+  .install-card h3 svg { width: 19px; height: 19px; color: var(--amber); flex: none; }
+  .install-card .tagline {
+    font-size: 12px;
+    letter-spacing: .1em;
+    color: var(--warm-2);
+    margin: 0 0 20px;
+  }
+  .steps {
+    list-style: none;
+    counter-reset: st;
+    margin: 0;
+    padding: 0;
+    font-size: 13.5px;
+    color: var(--warm);
+    line-height: 1.85;
+  }
+  .steps li {
+    counter-increment: st;
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 12px;
+  }
+  .steps li::before {
+    content: counter(st);
+    position: absolute;
+    left: 0; top: 2px;
+    width: 19px; height: 19px;
+    border-radius: 50%;
+    border: 1px solid var(--hair);
+    font-family: var(--mono);
+    font-size: 10.5px;
+    color: var(--amber);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+  }
+  .steps li b { color: var(--ink-2); font-weight: 600; }
+  .steps a { color: var(--amber); border-bottom: 1px solid var(--amber-soft); }
+  .steps a:hover { border-bottom-color: var(--amber); }
+
+  .kbd-block {
+    margin-top: 20px;
+    padding: 16px 18px;
+    border-radius: 12px;
+    border: 1px solid var(--hair-soft);
+    background: var(--hair-soft);
+    font-family: var(--mono);
+    font-size: 11.5px;
+    line-height: 2.05;
+    color: var(--warm);
+    overflow-x: auto;
+  }
+  .kbd-block b { color: var(--ink-2); font-weight: 600; }
+
+  .notice {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: var(--amber-soft);
+    color: var(--amber);
+    font-size: 11.5px;
+    letter-spacing: .08em;
+    line-height: 1.6;
+  }
+
+  /* ---------------- FAQ ---------------- */
+  .faq {
+    max-width: 860px;
+    margin: 0 auto;
+    border-top: 1px solid var(--hair-soft);
+  }
+  .faq details {
+    border-bottom: 1px solid var(--hair-soft);
+  }
+  .faq summary {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 22px 4px;
+    cursor: pointer;
+    list-style: none;
+    font-family: var(--serif);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: .03em;
+    color: var(--ink);
+    transition: color .22s var(--ease);
+  }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary:hover { color: var(--amber); }
+  .faq summary .q {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--warm-2);
+    letter-spacing: .06em;
+    flex: none;
+    width: 26px;
+  }
+  .faq summary .ico {
+    margin-left: auto;
+    position: relative;
+    width: 13px; height: 13px;
+    flex: none;
+  }
+  .faq summary .ico::before,
+  .faq summary .ico::after {
+    content: "";
+    position: absolute;
+    background: currentColor;
+    transition: transform .3s var(--ease), opacity .3s var(--ease);
+  }
+  .faq summary .ico::before { left: 0; right: 0; top: 6px; height: 1px; }
+  .faq summary .ico::after { top: 0; bottom: 0; left: 6px; width: 1px; }
+  .faq details[open] summary .ico::after { transform: scaleY(0); opacity: 0; }
+  .faq details[open] summary { color: var(--amber); }
+  .faq .a {
+    padding: 0 4px 26px 42px;
+    color: var(--warm);
+    font-size: 14.5px;
+    line-height: 1.95;
+    animation: fade .34s var(--ease);
+  }
+  .faq .a b { color: var(--ink-2); font-weight: 600; }
+  @keyframes fade { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+  @media (max-width: 560px) {
+    .faq summary { font-size: 15px; padding: 18px 2px; }
+    .faq .a { padding-left: 2px; }
+    .faq summary .q { display: none; }
+  }
+
+  /* ---------------- CTA band ---------------- */
+  .band {
+    text-align: center;
+    padding: clamp(56px, 8vw, 96px) 0;
+    border-top: 1px solid var(--hair-soft);
+    background:
+      radial-gradient(60% 80% at 50% 110%, var(--amber-soft), transparent 70%);
+  }
+  .band h2 { margin-bottom: 14px; }
+  .band p {
+    color: var(--warm);
+    font-size: 15px;
+    margin: 0 auto 34px;
+    max-width: 32em;
+    line-height: 1.9;
+  }
+
+  /* ---------------- Footer ---------------- */
+  footer {
+    border-top: 1px solid var(--hair-soft);
+    padding: 52px 0 44px;
+    font-size: 13px;
+    color: var(--warm);
+  }
+  .foot-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 36px;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+  .foot-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: var(--serif);
+    font-size: 16px;
+    letter-spacing: .05em;
+    color: var(--ink);
+  }
+  .foot-brand img { width: 34px; height: 34px; border-radius: 9px; }
+  .foot-brand small {
+    display: block;
+    font-family: var(--sans);
+    font-size: 11px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--warm-2);
+    margin-top: 2px;
+  }
+  .foot-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 28px;
+    font-size: 13px;
+  }
+  .foot-links a {
+    position: relative;
+    color: var(--warm);
+    transition: color .22s var(--ease);
+  }
+  .foot-links a:hover { color: var(--amber); }
+  .foot-bottom {
+    margin-top: 36px;
+    padding-top: 22px;
+    border-top: 1px solid var(--hair-soft);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 24px;
+    justify-content: space-between;
+    font-size: 11.5px;
+    letter-spacing: .06em;
+    color: var(--warm-2);
+  }
+
+  /* ---------------- Reveal ---------------- */
+  .js .reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity .8s var(--ease), transform .8s var(--ease);
+  }
+  .js .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .js .reveal { opacity: 1; transform: none; }
+  }
+
+  .skip {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: var(--ink);
+    color: var(--paper);
+    padding: 12px 20px;
+    border-radius: 0 0 10px 0;
+    z-index: 200;
+  }
+  .skip:focus { left: 0; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="./" aria-label="词境 WordContext 首页">
+      <img src="assets/icons/icon-512-rounded.png" width="28" height="28" alt="词境 App 图标" />
+      词境 <em>WordContext</em>
+    </a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#features">核心亮点</a>
+      <a href="#gallery">真机界面</a>
+      <a href="#plans">免费与会员</a>
+      <a href="#install">安装指引</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <a class="nav-cta" href="https://github.com/suijiao480257/WordContext/releases/latest" target="_blank" rel="noopener">
+      下载 Android
+    </a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="wrap">
+      <img class="hero-icon" src="assets/icons/icon-512-rounded.png" width="92" height="92" alt="词境 WordContext 应用图标" fetchpriority="high" />
+
+      <span class="eyebrow">WordContext · v1.3.0</span>
+
+      <h1>刷完单词，<br />马上读进<span class="amber"> AI 语境</span>里。</h1>
+
+      <p class="hero-sub">原研哉极简美学 × FSRS 科学记忆 × 18,000 词真人语音例句</p>
+
+      <p class="hero-desc">
+        大多数背单词 App 只解决「记住拼写」，考场真正卡住你的是——这个词放在句子里，你反应不过来。<br />
+        词境把断掉的链路接上：背词 → 读 AI 短文 → 点查生词 → 次日复盘。
+      </p>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/suijiao480257/WordContext/releases/latest" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>
+          下载 Android APK
+        </a>
+        <a class="btn btn-amber" href="https://wordcontext-app.pages.dev" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8"/><path d="M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18Z"/></svg>
+          立即打开网页版
+        </a>
+        <a class="btn btn-ghost" href="https://github.com/suijiao480257/WordContext/releases" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.55v-1.94c-3.2.7-3.88-1.54-3.88-1.54-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.26 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.21.66.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          GitHub Releases
+        </a>
+      </div>
+
+      <p class="hero-note">Android 正式签名包 7.71 MB ｜ 电脑与 iPhone 浏览器直接打开即用 ｜ 核心功能永久免费、免登录</p>
+
+      <div class="stats">
+        <div class="stat"><b>18,000<span class="u">词</span></b><span>全量例句</span></div>
+        <div class="stat"><b>36,000<span class="u">条</span></b><span>真人美音</span></div>
+        <div class="stat"><b>7.71<span class="u">MB</span></b><span>Android 安装包</span></div>
+        <div class="stat"><b>0<span class="u">广告</span></b><span>无开屏 · 无弹窗</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES ============ -->
+  <section class="sec" id="features">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-label">Why WordContext</span>
+        <h2>四个理由，让背单词这件事<br />重新变得安静而有效</h2>
+        <p class="sec-desc">没有花里胡哨的广告，没有打卡绑架，没有社交内卷。只有留白、科学和真实的语境。</p>
+      </div>
+
+      <div class="features">
+        <article class="card reveal">
+          <span class="card-idx">01</span>
+          <h3>纸白留白，拒绝广告与打卡绑架</h3>
+          <p>
+            原研哉纸白（<strong>#F7F7F5</strong>）与炭墨深色（<strong>#121211</strong>）双主题，暮色实景高通透液态玻璃双卡主页，支持自定义壁纸与每日云端壁纸轮换。
+            <strong>零开屏广告、零弹窗、零社交内卷、零打卡绑架。</strong>
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card-idx">02</span>
+          <h3>AI 语境短文，把词织进真题风格里</h3>
+          <p>
+            学完一组词，一键生成把它们织进去的短文，支持 <strong>50 字自定义风格</strong>（雅思阅读文章 / 高考 B 篇阅读 / 科技专栏…）。
+            句下译文开关、按句高亮朗读、0.75x–1.25x 倍速，<strong>点查任意生词并自动回流明日复习</strong>。生成的短文永久本地保存。
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card-idx">03</span>
+          <h3>FSRS 科学记忆 + 120Hz 整屏上滑刷词</h3>
+          <p>
+            融合 <strong>FSRS 与实时记忆电量排序</strong>：护肝心流模式先易后难、控上限防雪崩，备考清零模式到期词优先清空。
+            固定数量与心流无压双模式，中途退出<strong>断点续背</strong>；电脑端支持全套键盘快捷键。
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card-idx">04</span>
+          <h3>18,000 词全量真人美音，全部离线</h3>
+          <p>
+            全库 <strong>18,000 / 18,000 词</strong>均配齐统一雅思 6.5+ 难度例句与中文译文，配 <strong>36,000 条 Kokoro-82M 真人美音音频</strong>（单词 + 例句，非机械合成音）。
+            内置离线查词，支持词形还原、中文反查与词源解析。
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LOOP ============ -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="sec-label">The Loop</span>
+        <h2>一条真正闭合的学习链路</h2>
+        <p class="sec-desc">单词不再是一个孤立的词条，而是你在真实语境里见过、读过、点开过的东西。</p>
+      </div>
+
+      <div class="loop reveal">
+        <div class="loop-step">
+          <span class="n">STEP 01</span>
+          <h4>背词</h4>
+          <p>整屏上滑刷词，FSRS 决定今天该复习哪些、该学哪些。</p>
+        </div>
+        <div class="loop-step">
+          <span class="n">STEP 02</span>
+          <h4>读 AI 短文</h4>
+          <p>刚过关的词被织进一篇地道短文，风格由你定义。</p>
+        </div>
+        <div class="loop-step">
+          <span class="n">STEP 03</span>
+          <h4>点查生词</h4>
+          <p>阅读中任意点词，词形自动还原、当场查义，不打断心流。</p>
+        </div>
+        <div class="loop-step">
+          <span class="n">STEP 04</span>
+          <h4>次日复盘</h4>
+          <p>点开过的生词自动进入明日复习队列，形成闭环。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="sec" id="gallery">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="sec-label">Interface</span>
+        <h2>真机界面</h2>
+        <p class="sec-desc">全部为真机与真实浏览器截图，非设计稿。</p>
+      </div>
+
+      <div class="gallery reveal">
+        <figure class="shot">
+          <div class="shot-frame"><img src="assets/screenshots/mobile-home.png" width="1170" height="2532" loading="lazy" decoding="async" alt="词境首页：暮色实景背景与液态玻璃 Discover / Recall 双卡" /></div>
+          <figcaption><b>首页</b>暮色实景双卡</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="shot-frame"><img src="assets/screenshots/mobile-study-reveal-light.png" width="1170" height="2532" loading="lazy" decoding="async" alt="词境背词页纸白主题：词义揭示与例句朗读" /></div>
+          <figcaption><b>背词 · 纸白</b>词义揭示</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="shot-frame"><img src="assets/screenshots/mobile-study-reveal-dark.png" width="1170" height="2532" loading="lazy" decoding="async" alt="词境背词页炭墨深色主题" /></div>
+          <figcaption><b>背词 · 炭墨</b>深色模式</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="shot-frame"><img src="assets/screenshots/mobile-reading-passage.png" width="1170" height="2532" loading="lazy" decoding="async" alt="词境 AI 语境短文精读页，支持按句朗读与译文开关" /></div>
+          <figcaption><b>AI 语境短文</b>精读与朗读</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="shot-frame"><img src="assets/screenshots/mobile-reading-lookup.png" width="1170" height="2532" loading="lazy" decoding="async" alt="词境阅读中点查生词，词形还原并自动加入明日复习" /></div>
+          <figcaption><b>阅读点查</b>词形还原</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="shot-frame"><img src="assets/screenshots/mobile-library-calendar.png" width="1170" height="2532" loading="lazy" decoding="async" alt="词境书架页：月视图学习日历与近七日柱状图" /></div>
+          <figcaption><b>书架</b>月视图日历</figcaption>
+        </figure>
+      </div>
+
+      <div class="gallery-desktop reveal">
+        <figure class="shot">
+          <div class="shot-frame"><img src="assets/screenshots/desktop-study-dark.png" width="2880" height="1800" loading="lazy" decoding="async" alt="词境电脑宽屏背词界面，支持全键盘快捷键刷词" /></div>
+          <figcaption><b>电脑宽屏</b>全键盘快捷键刷词</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="shot-frame"><img src="assets/screenshots/desktop-reading.png" width="2880" height="1800" loading="lazy" decoding="async" alt="词境电脑宽屏 AI 语境短文精读界面" /></div>
+          <figcaption><b>电脑宽屏</b>AI 短文精读</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FREE VS PRO ============ -->
+  <section class="sec" id="plans">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="sec-label">Free vs Pro</span>
+        <h2>免费版诚意拉满，<br />只对真实成本收费</h2>
+        <p class="sec-desc">所有基础背词能力永久免费、免登录即可使用。只有真实产生服务器与 API 成本的两项能力属于会员。</p>
+      </div>
+
+      <div class="table-shell reveal">
+        <table class="cmp">
+          <thead>
+            <tr>
+              <th scope="col">能力</th>
+              <th scope="col">免费</th>
+              <th scope="col">会员</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="rowlabel">6 大内置词书<small>高考 / 四级 / 六级 / 考研 / 雅思 / AWL 学术高频词</small></td><td class="yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td class="rowlabel">18,000 词双语例句 + 36,000 条真人美音</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td class="rowlabel">离线查词 · 词形还原 · 中文反查 · 词源解析</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td class="rowlabel">FSRS 记忆调度 + 记忆电量排序</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td class="rowlabel">护肝心流 / 备考清零 · 固定数量 / 心流无压</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td class="rowlabel">120Hz 整屏上滑刷词 + 电脑端全键盘快捷键</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td class="rowlabel">断点续背 · 月视图日历 · 已学单词档案</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td class="rowlabel">自定义词书导入<small>TXT / CSV / 粘贴自动补全</small></td><td class="yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td class="rowlabel">自定义壁纸 · 纸白 / 炭墨双主题</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td class="rowlabel">开屏广告与弹窗</td><td class="no">无</td><td class="no">无</td></tr>
+            <tr class="pro"><td class="rowlabel">AI 语境短文精读<small>每日 2 篇配额，生成后永久本地保存</small></td><td class="no">—</td><td class="yes">✓</td></tr>
+            <tr class="pro"><td class="rowlabel">多端加密云同步<small>FSRS 曲线 / 统计 / 词单 / 偏好</small></td><td class="no">—</td><td class="yes">✓</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="promise reveal">
+        <b>到期承诺：</b>会员到期后，本地全部词书、词卡与学习记录<b>仍可永久免费使用</b>；云端进度在原账号下<b>冻结保留、不清空</b>，重新开通即接着续背。
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRICING ============ -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="sec-label">Pricing</span>
+        <h2>透明定价</h2>
+        <p class="sec-desc">无自动续费陷阱，无隐藏扣费。无需邮箱验证、无需复杂注册——下单即领专属会员号与密码，首次登录那一刻才开始计时。</p>
+      </div>
+
+      <div class="pricing reveal">
+        <article class="plan featured">
+          <span class="plan-tag">首发早鸟</span>
+          <h3 class="plan-name">永久会员</h3>
+          <div class="plan-price">
+            <span class="cur">¥</span><span class="num">39</span>
+            <span class="per">一次买断</span>
+          </div>
+          <p class="plan-strike">原价 ¥128</p>
+          <p class="plan-note">终身免续费，比 1 年卡还省 ¥19。适合确定要长期把英语啃下来的你。</p>
+          <ul class="plan-list">
+            <li>AI 语境短文精读（每日 2 篇）</li>
+            <li>多端加密云同步</li>
+            <li>全部免费功能永久可用</li>
+            <li class="dim">首发 15 天限时，之后恢复原价</li>
+          </ul>
+        </article>
+
+        <article class="plan">
+          <h3 class="plan-name">包年会员</h3>
+          <div class="plan-price">
+            <span class="cur">¥</span><span class="num">58</span>
+            <span class="per">/ 年</span>
+          </div>
+          <p class="plan-strike">原价 ¥144</p>
+          <p class="plan-note">折合 ¥4.8 / 月、约 ¥0.16 / 天，省 60%。适合按考试周期规划的你。</p>
+          <ul class="plan-list">
+            <li>AI 语境短文精读（每日 2 篇）</li>
+            <li>多端加密云同步</li>
+            <li>全部免费功能永久可用</li>
+            <li class="dim">到期后本地数据仍可永久使用</li>
+          </ul>
+        </article>
+
+        <article class="plan">
+          <h3 class="plan-name">包月会员</h3>
+          <div class="plan-price">
+            <span class="cur">¥</span><span class="num">12</span>
+            <span class="per">/ 月</span>
+          </div>
+          <p class="plan-strike">折合约 ¥0.40 / 天</p>
+          <p class="plan-note">轻量试水无压力。先用一个月确认它真的适合你的学习节奏。</p>
+          <ul class="plan-list">
+            <li>AI 语境短文精读（每日 2 篇）</li>
+            <li>多端加密云同步</li>
+            <li>全部免费功能永久可用</li>
+            <li class="dim">到期后本地数据仍可永久使用</li>
+          </ul>
+        </article>
+      </div>
+
+      <p class="pricing-foot">
+        首发 15 天早鸟为限时活动，具体开启日期以应用内公告为准。<br />
+        购买与开通请前往 <a href="https://afdian.com/a/jiuzhounian" target="_blank" rel="noopener" style="color:var(--amber)">爱发电官方小铺</a>。
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ INSTALL ============ -->
+  <section class="sec" id="install">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="sec-label">Install</span>
+        <h2>三端安装与使用</h2>
+        <p class="sec-desc">Android 装原生 App，iPhone 与电脑用浏览器直接打开，进度可通过会员云同步无缝续背。</p>
+      </div>
+
+      <div class="install">
+        <article class="install-card reveal">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 9h12v9a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V9Zm-2.5 0H4a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h.5a1 1 0 0 0 1-1v-6a1 1 0 0 0-1-1Zm17 0H20a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h.5a1 1 0 0 0 1-1v-6a1 1 0 0 0-1-1ZM7.2 3.6a.6.6 0 0 1 .82-.22l1.2.7A6.4 6.4 0 0 1 12 3.7c1 0 1.95.25 2.78.68l1.2-.7a.6.6 0 1 1 .6 1.04l-1.03.6A6.4 6.4 0 0 1 18.4 9H5.6a6.4 6.4 0 0 1 2.85-3.68l-1.03-.6a.6.6 0 0 1-.22-.82ZM9 7.2a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm6 0a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Z"/></svg>
+            Android
+          </h3>
+          <p class="tagline">原生 App · 7.71 MB · Android 7.0+</p>
+          <ol class="steps">
+            <li>打开 <a href="https://github.com/suijiao480257/WordContext/releases/latest" target="_blank" rel="noopener">Releases 最新版</a>，下载 <b>WordContext-v1.3.0-android.apk</b>。</li>
+            <li>国内网络可用<a href="https://1556789157-3nr9nv467n.ap-guangzhou.tencentscf.com/" target="_blank" rel="noopener">高速直链</a>；微信内扫码推荐<a href="https://www.pgyer.com/cijing-android" target="_blank" rel="noopener">蒲公英页面</a>。</li>
+            <li>允许「安装未知来源应用」后安装，<b>免登录直接用全部免费功能</b>。</li>
+          </ol>
+        </article>
+
+        <article class="install-card reveal">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.36 1.43a.6.6 0 0 1 .1.85c-.32.44-.68.83-1.07 1.17.28.3.53.64.73 1.01a.6.6 0 0 1-1.06.57 4.9 4.9 0 0 0-1.16-1.4A4.9 4.9 0 0 0 12 3.1c-.6 0-1.2.18-1.7.53a4.9 4.9 0 0 0-1.16 1.4.6.6 0 1 1-1.06-.57c.2-.37.45-.7.73-1.01a7.4 7.4 0 0 1-1.07-1.17.6.6 0 1 1 .95-.72c.4.53.86 1 1.37 1.4A6.1 6.1 0 0 1 12 1.9c.6 0 1.17.13 1.71.37.5-.4.97-.87 1.37-1.4a.6.6 0 0 1 .85-.1.6.6 0 0 1 .43.66ZM6.3 5.5h11.4c.72 0 1.3.58 1.3 1.3v11.4c0 .72-.58 1.3-1.3 1.3H6.3c-.72 0-1.3-.58-1.3-1.3V6.8c0-.72.58-1.3 1.3-1.3Zm1.2 2.1v9.8h9V7.6h-9Zm1.5 1.5h6v6h-6v-6Z"/></svg>
+            iPhone / iPad
+          </h3>
+          <p class="tagline">Safari 添加到主屏幕 · PWA</p>
+          <ol class="steps">
+            <li>用 <b>Safari</b> 打开 <a href="https://wordcontext-app.pages.dev" target="_blank" rel="noopener">wordcontext-app.pages.dev</a>。</li>
+            <li>点底部「分享」按钮 → 选择「<b>添加到主屏幕</b>」。</li>
+            <li>从主屏幕图标启动，即全屏无地址栏的 App 体验，支持离线重读已生成短文。</li>
+          </ol>
+          <span class="notice">暂未上架 Apple App Store</span>
+        </article>
+
+        <article class="install-card reveal">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="12.5" rx="1.6"/><path d="M8 20.5h8M12 16.5v4"/></svg>
+            Windows / macOS
+          </h3>
+          <p class="tagline">浏览器直接打开 · 宽屏 + 全键盘</p>
+          <ol class="steps">
+            <li>用 <b>Chrome / Edge / Safari</b> 打开 <a href="https://wordcontext-app.pages.dev" target="_blank" rel="noopener">wordcontext-app.pages.dev</a>，宽屏自动切换桌面布局。</li>
+            <li>地址栏右侧点「安装」图标，可固定为独立桌面应用窗口。</li>
+            <li>支持全套键盘快捷键，摸鱼与冲刺都极快。</li>
+          </ol>
+          <div class="kbd-block">
+            <b>1 2 3 4</b> 选择释义或评分<br />
+            <b>0</b> 不记得 / 重来<br />
+            <b>Space / Enter</b> 下一个 / 揭示<br />
+            <b>↑ / ↓</b> 切换词条<br />
+            <b>R</b> 单词发音 &nbsp;·&nbsp; <b>E</b> 例句朗读<br />
+            <b>Esc</b> 退出当前模式
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="sec" id="faq">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="sec-label">FAQ</span>
+        <h2>常见问题</h2>
+      </div>
+
+      <div class="faq reveal">
+        <details open>
+          <summary><span class="q">01</span>真的完全免费吗？有没有广告？<span class="ico" aria-hidden="true"></span></summary>
+          <div class="a">基础背词能力<b>永久免费、免登录即可使用</b>，没有任何开屏广告、横幅广告或激励视频。只有 AI 语境短文（每日 2 篇配额）与多端云同步这两项会产生服务器成本的能力属于会员。</div>
+        </details>
+
+        <details>
+          <summary><span class="q">02</span>不付费能用到什么程度？<span class="ico" aria-hidden="true"></span></summary>
+          <div class="a">6 大内置词书、18,000 词例句与真人发音、FSRS 复习调度、双模式刷词、自定义词书导入、学习日历与已学档案<b>全部免费且不限量</b>。你可以长期把它当作一个纯粹的离线背单词工具使用。</div>
+        </details>
+
+        <details>
+          <summary><span class="q">03</span>AI 短文每天几篇？生成后要联网才能看吗？<span class="ico" aria-hidden="true"></span></summary>
+          <div class="a">每日 <b>2 篇</b>公平使用配额。生成后的短文<b>永久保存在本地</b>，之后即使离线、即使会员到期，也仍可随时重读。</div>
+        </details>
+
+        <details>
+          <summary><span class="q">04</span>会员到期后我的学习记录会消失吗？<span class="ico" aria-hidden="true"></span></summary>
+          <div class="a">不会。到期后本地全部词书、词卡与学习记录<b>仍可永久免费使用</b>；云端进度在原账号下<b>冻结保留、不清空</b>。重新开通即接着续背。</div>
+        </details>
+
+        <details>
+          <summary><span class="q">05</span>iOS 版上架 App Store 了吗？<span class="ico" aria-hidden="true"></span></summary>
+          <div class="a"><b>暂未上架 Apple App Store。</b>iOS 端目前是 Safari「添加到主屏幕」的网页版（PWA），功能与 Android 原生版一致，同样支持离线重读与云同步。</div>
+        </details>
+
+        <details>
+          <summary><span class="q">06</span>支持导入自己的词书吗？<span class="ico" aria-hidden="true"></span></summary>
+          <div class="a">支持。TXT / CSV 文件上传或直接粘贴均可，会自动创建独立词书，并自动补全音标、多词性与例句。</div>
+        </details>
+
+        <details>
+          <summary><span class="q">07</span>换手机或换电脑后能继续背吗？<span class="ico" aria-hidden="true"></span></summary>
+          <div class="a">可以。会员的<b>多端加密云同步</b>会同步 FSRS 记忆曲线、每日学习统计、自定义词单与偏好设置，手机、电脑、iPhone 之间无缝续背，并支持 7 天离线保活。</div>
+        </details>
+
+        <details>
+          <summary><span class="q">08</span>安装包为什么只有 7.71 MB？<span class="ico" aria-hidden="true"></span></summary>
+          <div class="a">Android 正式签名包仅 <b>7.71 MB</b>，零冗余 SDK，冷启动无阻塞。词库与音频全部以离线资源形式随包分发，不依赖首次启动联网下载。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA BAND ============ -->
+  <section class="band">
+    <div class="wrap">
+      <div class="reveal">
+        <span class="sec-label">Start now</span>
+        <h2>今天背的每一个词，<br />都该在句子里再遇见一次。</h2>
+        <p>免费、无广告、免登录。装上就能开始，不喜欢随时删掉，不留任何东西。</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://github.com/suijiao480257/WordContext/releases/latest" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>
+            下载 Android APK
+          </a>
+          <a class="btn btn-ghost" href="https://wordcontext-app.pages.dev" target="_blank" rel="noopener">打开网页版</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <img src="assets/icons/icon-512-rounded.png" width="34" height="34" alt="词境 App 图标" loading="lazy" />
+        <div>
+          词境 WordContext
+          <small>Independent · Zero Ads</small>
+        </div>
+      </div>
+      <nav class="foot-links" aria-label="页脚导航">
+        <a href="https://afdian.com/a/jiuzhounian" target="_blank" rel="noopener">爱发电支持</a>
+        <a href="https://github.com/suijiao480257/WordContext" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/suijiao480257/WordContext/releases" target="_blank" rel="noopener">全部版本</a>
+        <a href="https://github.com/suijiao480257/WordContext/issues" target="_blank" rel="noopener">问题反馈</a>
+        <a href="mailto:480257286@qq.com">480257286@qq.com</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 词境 WordContext · 独立开发，持续维护</span>
+      <span>Android 原生 App ｜ iOS Safari PWA ｜ Windows &amp; macOS 网页版</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    document.documentElement.classList.add("js");
+
+    var nav = document.getElementById("nav");
+    var onScroll = function () {
+      if (!nav) return;
+      if (window.scrollY > 8) nav.classList.add("is-stuck");
+      else nav.classList.remove("is-stuck");
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+
+    var items = document.querySelectorAll(".reveal");
+    if (!("IntersectionObserver" in window)) {
+      for (var i = 0; i < items.length; i++) items[i].classList.add("in");
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          e.target.classList.add("in");
+          io.unobserve(e.target);
+        }
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+    for (var j = 0; j < items.length; j++) io.observe(items[j]);
+  })();
+</script>
+</body>
+</html>

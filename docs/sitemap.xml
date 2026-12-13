@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://suijiao480257.github.io/WordContext/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://suijiao480257.github.io/WordContext/assets/og-cover.png</image:loc>
+      <image:title>词境 WordContext — 原研哉极简美学 × FSRS 科学记忆 × AI 语境短文</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://suijiao480257.github.io/WordContext/assets/screenshots/mobile-home.png</image:loc>
+      <image:title>词境首页：暮色实景与液态玻璃 Discover / Recall 双卡</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://suijiao480257.github.io/WordContext/assets/screenshots/mobile-study-reveal-light.png</image:loc>
+      <image:title>词境背词页纸白主题：词义揭示与例句朗读</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://suijiao480257.github.io/WordContext/assets/screenshots/mobile-study-reveal-dark.png</image:loc>
+      <image:title>词境背词页炭墨深色主题</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://suijiao480257.github.io/WordContext/assets/screenshots/mobile-reading-passage.png</image:loc>
+      <image:title>词境 AI 语境短文精读页，支持按句朗读与译文开关</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://suijiao480257.github.io/WordContext/assets/screenshots/mobile-reading-lookup.png</image:loc>
+      <image:title>词境阅读中点查生词，词形还原并自动加入明日复习</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://suijiao480257.github.io/WordContext/assets/screenshots/mobile-library-calendar.png</image:loc>
+      <image:title>词境书架页：月视图学习日历与近七日柱状图</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://suijiao480257.github.io/WordContext/assets/screenshots/desktop-study-dark.png</image:loc>
+      <image:title>词境电脑宽屏背词界面，支持全键盘快捷键刷词</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://suijiao480257.github.io/WordContext/assets/screenshots/desktop-reading.png</image:loc>
+      <image:title>词境电脑宽屏 AI 语境短文精读界面</image:title>
+    </image:image>
+  </url>
+</urlset>

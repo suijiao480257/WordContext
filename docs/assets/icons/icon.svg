@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1E22" />
+      <stop offset="55%" stop-color="#141417" />
+      <stop offset="100%" stop-color="#0C0C0F" />
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="68%" cy="62%" r="36%">
+      <stop offset="0%" stop-color="#E59A38" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#E59A38" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#E59A38" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="cardBack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.05" />
+    </linearGradient>
+    <linearGradient id="cardFront" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.08" />
+    </linearGradient>
+    <linearGradient id="inkLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F2F2EE" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#D4D4D8" stop-opacity="0.72" />
+    </linearGradient>
+  </defs>
+
+  <!-- 全出血炭墨底色（兼容各平台裁切） -->
+  <rect width="512" height="512" fill="url(#bg)" />
+  <rect width="512" height="512" fill="url(#amberGlow)" />
+
+  <!-- 上卡：Discover 极简玻璃卡轮廓（左偏） -->
+  <rect
+    x="104"
+    y="132"
+    width="232"
+    height="122"
+    rx="26"
+    fill="url(#cardBack)"
+    stroke="#FFFFFF"
+    stroke-opacity="0.16"
+    stroke-width="2.5"
+  />
+  <rect x="136" y="176" width="96" height="10" rx="5" fill="url(#inkLine)" />
+  <rect x="136" y="200" width="56" height="7" rx="3.5" fill="#A1A1AA" fill-opacity="0.58" />
+  <circle cx="296" cy="193" r="10" fill="#E59A38" fill-opacity="0.88" />
+
+  <!-- 下卡：Recall 平行交叠玻璃卡轮廓（右偏） -->
+  <rect
+    x="176"
+    y="234"
+    width="232"
+    height="122"
+    rx="26"
+    fill="url(#cardFront)"
+    stroke="#FFFFFF"
+    stroke-opacity="0.24"
+    stroke-width="2.5"
+  />
+  <rect x="208" y="278" width="104" height="10" rx="5" fill="url(#inkLine)" />
+  <rect x="208" y="302" width="66" height="7" rx="3.5" fill="#D4D4D8" fill-opacity="0.62" />
+
+  <!-- 四格记忆信号点缀（右下角温润琥珀金递增） -->
+  <rect x="332" y="300" width="8" height="10" rx="4" fill="#E59A38" fill-opacity="0.45" />
+  <rect x="346" y="294" width="8" height="16" rx="4" fill="#E59A38" fill-opacity="0.68" />
+  <rect x="360" y="286" width="8" height="24" rx="4" fill="#E59A38" fill-opacity="0.92" />
+  <rect x="374" y="278" width="8" height="32" rx="4" fill="#F6C478" />
+</svg>
