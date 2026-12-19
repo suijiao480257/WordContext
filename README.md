@@ -8,7 +8,7 @@
 
 原研哉极简美学 × 9,084 核心词朗文风双解词典 × FSRS 科学记忆 × 18,000 词真人语音例句
 
-[![Version](https://img.shields.io/badge/Version-v1.3.2-D9861C?style=flat-square)](https://github.com/suijiao480257/WordContext/releases/latest)
+[![Version](https://img.shields.io/badge/Version-v1.3.3-D9861C?style=flat-square)](https://github.com/suijiao480257/WordContext/releases/latest)
 [![Android](https://img.shields.io/badge/Android-7.90%20MB-121211?style=flat-square&logo=android&logoColor=white)](https://github.com/suijiao480257/WordContext/releases/latest)
 [![Web PWA](https://img.shields.io/badge/Web-PWA-121211?style=flat-square&logo=pwa&logoColor=white)](https://wordcontext-app.pages.dev)
 [![Zero Ads](https://img.shields.io/badge/Ads-Zero-6E6D68?style=flat-square)](https://github.com/suijiao480257/WordContext#-免费功能-vs-会员功能)
@@ -158,7 +158,7 @@
 
 ### 🤖 Android
 
-1. 打开 [Releases 最新版](https://github.com/suijiao480257/WordContext/releases/latest)，下载 `WordContext-v1.3.2-android.apk`
+1. 打开 [Releases 最新版](https://github.com/suijiao480257/WordContext/releases/latest)，下载 `WordContext-v1.3.3-android.apk`
 2. 国内用户可用高速直链：[**点此下载**](https://1556789157-3nr9nv467n.ap-guangzhou.tencentscf.com/)（微信内扫码推荐 [蒲公英页面](https://www.pgyer.com/cijing-android)）
 3. 允许「安装未知来源应用」后安装即可，**免登录直接用全部免费功能**
 
