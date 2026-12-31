@@ -8,8 +8,8 @@
 
 原研哉极简美学 × 9,084 核心词朗文风双解词典 × FSRS 科学记忆 × 18,000 词真人语音例句
 
-[![Version](https://img.shields.io/badge/Version-v1.3.4-D9861C?style=flat-square)](https://github.com/suijiao480257/WordContext/releases/latest)
-[![Android](https://img.shields.io/badge/Android-7.91%20MB-121211?style=flat-square&logo=android&logoColor=white)](https://github.com/suijiao480257/WordContext/releases/latest)
+[![Version](https://img.shields.io/badge/Version-v1.3.5-D9861C?style=flat-square)](https://github.com/suijiao480257/WordContext/releases/latest)
+[![Android](https://img.shields.io/badge/Android-7.92%20MB-121211?style=flat-square&logo=android&logoColor=white)](https://github.com/suijiao480257/WordContext/releases/latest)
 [![Web PWA](https://img.shields.io/badge/Web-PWA-121211?style=flat-square&logo=pwa&logoColor=white)](https://wordcontext-app.pages.dev)
 [![Zero Ads](https://img.shields.io/badge/Ads-Zero-6E6D68?style=flat-square)](https://github.com/suijiao480257/WordContext#-免费功能-vs-会员功能)
 [![FSRS](https://img.shields.io/badge/FSRS-Spaced%20Repetition-6E6D68?style=flat-square)](https://github.com/open-spaced-repetition)
@@ -18,7 +18,7 @@
 
 ### [⬇️ 立即下载 Android](https://github.com/suijiao480257/WordContext/releases/latest) &nbsp;·&nbsp; [🌐 打开网页版](https://wordcontext-app.pages.dev) &nbsp;·&nbsp; [✨ 访问官网落地页](https://suijiao480257.github.io/WordContext/) &nbsp;·&nbsp; [☕ 爱发电支持](https://afdian.com/a/jiuzhounian)
 
-<sub>Android 原生正式签名包 7.91 MB ｜ 电脑与 iPhone 浏览器直接打开即用，无需安装</sub>
+<sub>Android 原生正式签名包 7.92 MB ｜ 电脑与 iPhone 浏览器直接打开即用，无需安装</sub>
 
 </div>
 
@@ -38,9 +38,9 @@
 
 ## 核心亮点
 
-### 1 · 纸白留白，高度可定制的沉浸背词体验
+### 1 · 纸白留白，高度可定制的沉浸背词 + 专注白噪音
 
-原研哉纸白（`#F7F7F5`）与炭墨深色（`#121211`）黄金比例排版，暮色实景高通透液态玻璃双卡主页，支持自定义壁纸与每日云端壁纸轮换。Android 端支持沉浸隐藏状态栏与 120Hz 零闪屏上滑切词；背词页「首页显示栏」支持自由多选定制（未选栏目自动收纳进卡片背面），点击英文主词或例句即可直接发声。**零开屏广告、零弹窗、零社交内卷、零打卡绑架。**
+原研哉纸白（`#F7F7F5`）与炭墨深色（`#121211`）黄金比例排版，暮色实景高通透液态玻璃双卡主页，支持自定义壁纸与每日云端壁纸轮换。Android 端支持沉浸隐藏状态栏与 120Hz 零闪屏上滑切词；背词页「首页显示栏」支持自由多选定制（未选栏目自动收纳进卡片背面），点击英文主词或例句即可直接发声；内置 **18 轨专注白噪音多轨混音**（3 种本地零流量纯色降噪 + 15 种开源环境音按需离线缓存，支持 3 轨自由叠加、跨页不断播与读词温和闪避）。**零开屏广告、零弹窗、零社交内卷、零打卡绑架。**
 
 ### 2 · AI 语境短文，把词织进真题风格的句子里
 
@@ -132,6 +132,7 @@
 | 背词首页自由选栏 + 120Hz 沉浸零闪屏上滑 + 电脑端全键盘快捷键 | ✅ | ✅ |
 | 断点续背 · 一键标熟与无损撤销 · 稳定乱序同步 · 月视图日历 · 内置示例预览短文 | ✅ | ✅ |
 | 自定义词书导入（TXT / CSV / 粘贴自动补全） | ✅ | ✅ |
+| 专注白噪音（18 轨自由 3 轨混音 · 4 组官方预设 · 读词自动闪避 · 离线缓存） | ✅ | ✅（另支持保存 6 组个人配方） |
 | 自定义壁纸 · 纸白 / 炭墨双主题 | ✅ | ✅ |
 | 开屏广告 | **无** | **无** |
 | **AI 语境短文精读**（每日 3 篇 · 流式边写边显示 · 失败零扣次 · 生成后永久本地保存） | — | ✅ |
@@ -159,7 +160,7 @@
 
 ### 🤖 Android
 
-1. 打开 [Releases 最新版](https://github.com/suijiao480257/WordContext/releases/latest)，下载 `WordContext-v1.3.4-android.apk`
+1. 打开 [Releases 最新版](https://github.com/suijiao480257/WordContext/releases/latest)，下载 `WordContext-v1.3.5-android.apk`
 2. 国内用户可用高速直链：[**点此下载**](https://1556789157-3nr9nv467n.ap-guangzhou.tencentscf.com/)（微信内扫码推荐 [蒲公英页面](https://www.pgyer.com/cijing-android)）
 3. 允许「安装未知来源应用」后安装即可，**免登录直接用全部免费功能**
 
@@ -238,7 +239,7 @@ Esc             退出当前模式
 <details>
 <summary><b>安装包为什么这么小？</b></summary>
 
-Android 正式签名包仅 **7.91 MB**，零冗余 SDK，冷启动无阻塞。词库与音频全部以离线资源形式随包分发，不依赖首次启动联网下载。
+Android 正式签名包仅 **7.92 MB**，零冗余 SDK，冷启动无阻塞。词库与音频全部以离线资源形式随包分发，不依赖首次启动联网下载。
 </details>
 
 ---
@@ -268,6 +269,6 @@ Android 正式签名包仅 **7.91 MB**，零冗余 SDK，冷启动无阻塞。�
 - **Content**: 6 built-in word lists (Gaokao / CET-4 / CET-6 / Postgraduate / IELTS / AWL), 18,000 words with bilingual example sentences, and 36,000 human-sounding American English audio clips — all offline.
 - **The loop**: study a batch → generate an AI passage that weaves those exact words into a custom-style text → tap any word while reading to look it up (auto-lemmatized) → it returns to tomorrow's review queue.
 - **Free vs. Pro**: every core study feature is free forever, no sign-in, no ads. Only AI passages (2/day quota, saved locally forever) and encrypted multi-device sync are paid.
-- **Platforms**: native Android APK (7.91 MB) and a full-featured web PWA for desktop and iOS Safari.
+- **Platforms**: native Android APK (7.92 MB) and a full-featured web PWA for desktop and iOS Safari.
 
 ⬇️ [Download for Android](https://github.com/suijiao480257/WordContext/releases/latest) &nbsp;·&nbsp; 🌐 [Open the web app](https://wordcontext-app.pages.dev) &nbsp;·&nbsp; ✨ [Landing page](https://suijiao480257.github.io/WordContext/)
